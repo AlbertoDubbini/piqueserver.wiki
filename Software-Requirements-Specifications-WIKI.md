@@ -1,0 +1,57 @@
+# Software Requirements Specifications (SRS)
+
+## IEEE Standard in a nutshell 
+
+### Nature of SRS
+
+The basic issues that the SRS writer shall address are the following:
+- Functionality
+- External interfaces
+- Performance
+- Attributes
+- Design constraints imposed on the implementation
+SRS should define all of the software requirements without describing any design or implementation details and without adding any additional constraints to ones needed.
+
+### Characteristics of a good SRS
+
+- _Correct_ <=> every requirement stated shall be meet by the software.
+- _Unambiguous_ <=> there's only one interpretation for what's written.
+- _Complete_ <=> it contains all significant requirements, all possible responses to different inputs, all references, definitions of specific terms and units of measure.
+- _Consistent_ <=> it's internally consistent.
+- _Ranked for importance or stability_ <=> each requirement has a unique identifier to indicate its importance/stability.
+- _Verifiable_ <=> every requirement stated can be verified with some finite cost-effective process.
+- _Modifiable_ <=> the structure and style make the requirement easy to change while keeping consistency and correctness.
+- _Traceable_ <=> the origin of each of its requirements is clear and facilitates referencing.
+
+### SRS preparation and evolution
+
+In a real project customer and supplier should jointly prepare the SRS writing all is known at that time. The SRS could be (and often are) updated as the software development 
+
+### The parts of an SRS
+
+- **1. Introduction**
+  - Purpose --> purpose and audience
+  - Scope --> identify the software products
+  - Definitions, acronyms and abbreviations --> to properly understand the document
+  - References --> list of referenced document and sources
+  - Overview 
+- **2. Overall description**
+  - Product perspective -->
+  - Product functions -->
+  - User characteristics -->
+  - Constraints -->
+  - Assumptions and dependencies -->
+
+- **3. Specific Requirements**
+
+## SRS standard applied to this project
+The SRS 
+We focus mainly on the **functional requirements**.
+Each requirement has:
+- name/ID
+- title
+- description
+- optional attributes as appropriate
+In order to fulfil the IEEE standard the resulting SRS should have all the **Characteristics of a good SRS** and in a format .
+
+Reference: IEEE Recommended Practice for Software Requirements Specifications (IEEE Std 830-1998).
