@@ -38,19 +38,20 @@ In a real project customer and supplier should jointly prepare the SRS writing a
 - **2. Overall description**
   - Product perspective --> put the product into perspective with other related products (system interfaces, user interfaces, hardware interfaces, software interfaces, ...)
   - Product functions --> major functions that the software will perform
-  - User characteristics -->
-  - Constraints -->
+  - User characteristics
+  - Constraints
   - Assumptions and dependencies --> factors that affect the requirements
-- **3. Specific Requirements**
+- **3. Specific Requirements**  
+This section should contain all of the software requirements to a level of detail sufficient to enable designers to design a system to satisfy those requirements, and testers to test that the system satisfies those requirements. Example of fields: external interfaces, functions, performance requirements, design constraints, attributes, ...
 
 ## SRS standard applied to this project
-The SRS 
-We focus mainly on the **functional requirements**.
+
+The SRS should follow the outline described in the **Parts of an SRS**, but it'll be restricted only to the parts relevant for our small project. We'll focus mainly on the third part in order to write **functional requirements**.
 Each requirement has:
 - name/ID
 - title
 - description
-- optional attributes as appropriate
-In order to fulfil the IEEE standard the resulting SRS should have all the **Characteristics of a good SRS** and in a format .
+- optional fields as appropriate
+In order to fulfil the IEEE standard the resulting SRS should have all the **Characteristics of a good SRS**.
 
 Reference: IEEE Recommended Practice for Software Requirements Specifications (IEEE Std 830-1998).
