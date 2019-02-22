@@ -25,7 +25,7 @@ SRS should define all of the software requirements without describing any design
 
 ### SRS preparation and evolution
 
-In a real project customer and supplier should jointly prepare the SRS writing all is known at that time. The SRS could be (and often are) updated as the software development 
+In a real project customer and supplier should jointly prepare the SRS writing all is known at that time. The SRS could be (and often are) updated as the software development progresses.
 
 ### The parts of an SRS
 
@@ -36,12 +36,11 @@ In a real project customer and supplier should jointly prepare the SRS writing a
   - References --> list of referenced document and sources
   - Overview 
 - **2. Overall description**
-  - Product perspective -->
-  - Product functions -->
+  - Product perspective --> put the product into perspective with other related products (system interfaces, user interfaces, hardware interfaces, software interfaces, ...)
+  - Product functions --> major functions that the software will perform
   - User characteristics -->
   - Constraints -->
-  - Assumptions and dependencies -->
-
+  - Assumptions and dependencies --> factors that affect the requirements
 - **3. Specific Requirements**
 
 ## SRS standard applied to this project
