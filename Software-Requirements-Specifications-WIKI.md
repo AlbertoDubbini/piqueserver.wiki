@@ -10,11 +10,12 @@ The basic issues that the SRS writer shall address are the following:
 - Performance
 - Attributes
 - Design constraints imposed on the implementation
-SRS should define all of the software requirements without describing any design or implementation details and without adding any additional constraints to ones needed.
+
+SRS should define all of the software requirements without describing any design or implementation details and without adding any additional constraints to the ones needed.
 
 ### Characteristics of a good SRS
 
-- _Correct_ <=> every requirement stated shall be meet by the software.
+- _Correct_ <=> every stated requirement shall be meet by the software.
 - _Unambiguous_ <=> there's only one interpretation for what's written.
 - _Complete_ <=> it contains all significant requirements, all possible responses to different inputs, all references, definitions of specific terms and units of measure.
 - _Consistent_ <=> it's internally consistent.
@@ -25,7 +26,7 @@ SRS should define all of the software requirements without describing any design
 
 ### SRS preparation and evolution
 
-In a real project customer and supplier should jointly prepare the SRS writing all is known at that time. The SRS could be (and often are) updated as the software development progresses.
+In a real project customer and supplier should jointly prepare the SRS writing all is known at that time. The SRS could be updated as the software development progresses.
 
 ### The parts of an SRS
 
@@ -46,12 +47,13 @@ This section should contain all of the software requirements to a level of detai
 
 ## SRS standard applied to this project
 
-The SRS should follow the outline described in the **Parts of an SRS**, but it'll be restricted only to the parts relevant for our small project. We'll focus mainly on the third part in order to write **functional requirements**.
+The SRS should follow the outline described in the **Parts of an SRS**, but it'll be restricted only to the parts relevant for our small project. We'll focus mainly on part 3 in order to write **functional requirements**.
 Each requirement has:
 - name/ID
 - title
 - description
 - optional fields as appropriate
+
 In order to fulfil the IEEE standard the resulting SRS should have all the **Characteristics of a good SRS**.
 
 Reference: IEEE Recommended Practice for Software Requirements Specifications (IEEE Std 830-1998).
