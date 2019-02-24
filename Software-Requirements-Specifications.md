@@ -19,7 +19,7 @@ This SRS are derived based on:
 - [documentation](https://piqueserver.readthedocs.io/en/latest/index.html) provided by the developers, in particular the [extensions architecture](https://piqueserver.readthedocs.io/en/latest/architecture.html#extension-scripts) part that has been written specifically to help with this refactoring process;
 - [source code of the piqueserver package](https://github.com/piqueserver/piqueserver/tree/master/piqueserver), with special focus on the file [./server.py](https://github.com/piqueserver/piqueserver/blob/master/piqueserver/server.py) (the one mostly interested by the refactoring).
 
-## 2. Overall descrition
+## 2. Overall description
 
 ### 2.1 Product perspective
 
