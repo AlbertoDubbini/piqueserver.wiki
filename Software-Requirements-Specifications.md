@@ -49,7 +49,7 @@ As a consequence, the major functions the product aims to achieve are the follow
 
 ### 2.3 Constraints
 
-Since the nature of the process of refactoring, there are a lot of design/implementation constraints. Thus, even if it's good practice not to include details on design/implementation in a requirement, here it's hard to define requirements that are completely indipendent from the implementation. On the contrary some of them explicitely consists of properties strictly related to the implementation.
+Since the nature of the process of refactoring, there are a lot of design/implementation constraints. Thus, even if it's good practice not to include details on design/implementation in a requirement, here it's hard to define requirements that are completely independent from the implementation. On the contrary some of them explicitely consists of properties strictly related to the implementation.
 
 ## 3. Specific Requirements
 
