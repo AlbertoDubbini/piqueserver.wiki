@@ -68,7 +68,7 @@ The following requiremnts are ranked by importance and the ID is assigned accord
 - Title: Load the scripts.
 - Description: The Extension module is able to load all the script modules in a safe way. This requires to implement also some error handling feature. This functionality must be implemented for both the regular extension scripts (#2.1) and game mode scripts (#2.2).
 - Interface:
-  - Input: The configuration (that contains also the list of scripts names).
+  - Input: The configuration (that contains also the list of regular scripts and the game mode script).
   - Output: The loaded scripts modules.
 
 ### Requirement #3: Apply the scripts
