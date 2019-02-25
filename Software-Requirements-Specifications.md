@@ -43,7 +43,7 @@ The new module Extension is meant to solve some issues that are intrinsic of the
 
 As a consequence, the major functions the product aims to achieve are the following:
 
-- make the scripts logic and the server logic more indipendent with each other;
+- make the scripts logic and the server logic more independent with each other;
 - define a better API for scripts' handling;
 - clean up the code.
 
