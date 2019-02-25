@@ -80,7 +80,7 @@ The following requiremnts are ranked by importance and the ID is assigned accord
   - Input: The scripts modules.
   - Output: The Protocol and Connection class resulting after scripts are applied.
 
-### Requiremnt #4: Regular extension scripts validation
+### Requirment #4: Regular extension scripts validation
 
 - ID: 4
 - Title: Regular extension scripts validation.
@@ -89,7 +89,7 @@ The following requiremnts are ranked by importance and the ID is assigned accord
   - Input: The scripts names.
   - Output: A boolean representing the result of the validation.
 
-### Requiremnt #5: Game mode script check
+### Requirment #5: Game mode script check
 
 - ID: 5
 - Title: Game mode script check.
