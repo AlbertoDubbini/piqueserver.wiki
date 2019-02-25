@@ -1,6 +1,6 @@
 ## UML before refactoring
 
-![UML before refactoring](https://i.imgur.com/DsU514j.png)
+![UML before refactoring](https://i.imgur.com/gvktc6a.png)
 
 ## UML after refactoring
 
