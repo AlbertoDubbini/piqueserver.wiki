@@ -35,5 +35,5 @@ In details:
 It's good practice (and also criteria for P+) to trace existing and new test cases to the requirements. In order to maintain coherence with the repo structure, we should create a file named `test_extension.py` and put it in the `tests/piqueserver` directory. We should also create a `test_scripts` directory under directory `tests/piqueserver` here we whould place our test-scripts in order to test loading scripts in `test_extensions.py`. 
 - Requirement #1: write a **new unit test** that, given a script name load a script and assert that the returned module is loaded properly. _Done_: `test_load_script()`
 - Requirement #2: write a **new unit test** that applies the script of a given script module and then assert that the resulting class has some of the desired properties. _Done_: `test_apply_scripts()`
-- Requirement #3: move the **old unit test** `test_checkscripts()` from file `test_server.py`.
+- Requirement #3: move the **old unit test** `test_checkscripts()` from file `test_server.py`. _Done_
 - Requirement #4: write a **new unit test** that use a name for game mode, check it and then assert if the result is as expected. _Done_: `test_check_game_mode()`
