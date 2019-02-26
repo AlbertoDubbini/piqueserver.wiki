@@ -87,4 +87,4 @@ The following requiremnts are ranked by importance and the ID is assigned accord
 - ID: 4
 - Title: Game mode script check.
 - Description: The above mentioned extension module is able to check if a game mode is valid with respect to the expected attribute game_mode (CTF or TC).
-- Dependencies: This requirement can be implemented togheter with the requirements #2.2 and #3.2.
+- Dependencies: This requirement can be implemented togheter with the requirements concerning the game mode scripts.
