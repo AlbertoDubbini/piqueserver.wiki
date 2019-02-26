@@ -8,15 +8,26 @@ In details:
 # Refactor plan
 
 - Functions we want
-    1. load_script(config)
-        - parameters: config
+    1. load_scripts(scripts, script_dir, script_type)
+        - parameters: scripts: names of scripts to load, script_dir: directory of scripts, script_type: script or game_mode
         - return: list of modules
-    2. apply_scripts(scripts, config)
+    2. load_scripts_regular_extension(scripts, script_dir)
+        - Wrapper for regular scripts, will call load_scripts method with type script
+        - parameters: scripts: names of scripts to load, script_dir: directory of scripts, script_type: script or game_mode
+        - return: list of modules
+    3. load_script_game_mode(script_name, script_dir)
+        - Wrapper for regular scripts, will call load_scripts method with type game_mode
+        - parameters: scripts: names of scripts to load, script_dir: directory of scripts, script_type: script or game_mode
+        - return: list of modules
+    4. apply_scripts(scripts, config)
         - parameters: a list of modules/scripts and config
         - return: protocol and connection class
-    3. check_scripts(scripts)
+    5. check_scripts(scripts)
         - parameters: a list of script names
         - return: True if a script is only applied once otherwise false
+    6. check_game_mode(game_mode_name)
+        - parameters: name of game mode
+        - return: True if filename is not in ('ctf', 'tc')
 
 
 ## Testing the refactored code
