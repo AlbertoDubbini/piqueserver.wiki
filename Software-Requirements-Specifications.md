@@ -59,19 +59,19 @@ The following requiremnts are ranked by importance and the ID is assigned accord
 
 - ID: 1
 - Title: Load the scripts.
-- Description: To enhance modularity, scripts should be loaded behind a separate interface. For instance, this could be applied by creating a new module extensions.py that handles the load function. Within this new module there should also exist some error handling feature. This functionality must be implemented for both the regular extension scripts and game mode scripts.
+- Description: To enhance modularity, scripts should be loaded behind a separate interface. Within this new module there should also exist some error handling feature. This functionality must be implemented for both the regular extension scripts and game mode scripts.
 - Interface:
-  - Input: The configuration (that contains also the list of regular scripts and the game mode script).
-  - Output: The loaded scripts modules.
+  - Input: The script name and the directory to the script.
+  - Output: A list of the loaded scripts modules.
 
 ### Requirement #2: Apply the scripts
 
 - ID: 2
 - Title: Apply the scripts
-- Description: Within the extensions module argued for above, there should exist functionality to apply a set of script modules in order to build a desired Protocol- and Connection class. This functionality must be implemented for both the regular extension scripts and game mode scripts.
+- Description: Within the extensions module argued for above, there should exist functionality to apply a set of script modules in order to build a desired protocol and connection class. This functionality must be implemented for both the regular extension scripts and game mode scripts.
 - Interface:
-  - Input: The scripts modules.
-  - Output: The Protocol and Connection class resulting after scripts are applied.
+  - Input: The scripts, the configuration and the protocol and connection class.
+  - Output: The protocol and connection class after scripts have been applied.
 
 ### Requirement #3: Regular extension scripts validation
 
@@ -86,5 +86,7 @@ The following requiremnts are ranked by importance and the ID is assigned accord
 
 - ID: 4
 - Title: Game mode script check.
-- Description: The above mentioned extension module is able to check if a game mode is valid with respect to the expected attribute game_mode (CTF or TC).
-- Dependencies: This requirement can be implemented togheter with the requirements concerning the game mode scripts.
+- Description: The module is able to check if a game mode is valid with respect to the expected attribute game_mode (CTF or TC).
+- Interface:
+  - Input: The game mode name.
+  - Output: A boolean representing the result of the validation.
