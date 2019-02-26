@@ -13,14 +13,14 @@ In details:
         - return: list of modules
     2. load_scripts_regular_extension(scripts, script_dir)
         - Wrapper for regular scripts, will call load_scripts method with type script
-        - parameters: scripts: names of scripts to load, script_dir: directory of scripts, script_type: script or game_mode
+        - parameters: scripts: names of scripts to load, script_dir: directory of scripts
         - return: list of modules
     3. load_script_game_mode(script_name, script_dir)
         - Wrapper for regular scripts, will call load_scripts method with type game_mode
-        - parameters: scripts: names of scripts to load, script_dir: directory of scripts, script_type: script or game_mode
+        - parameters: scripts: names of scripts to load, script_dir: directory of scripts
         - return: list of modules
-    4. apply_scripts(scripts, config)
-        - parameters: a list of modules/scripts and config
+    4. apply_scripts(scripts, config, protocol_class, connection_class)
+        - parameters: a list of modules/scripts, config, protocol_class to update, connection_class to update
         - return: protocol and connection class
     5. check_scripts(scripts)
         - parameters: a list of script names
@@ -33,11 +33,7 @@ In details:
 ## Testing the refactored code
 
 It's good practice (and also criteria for P+) to trace existing and new test cases to the requirements. In order to maintain coherence with the repo structure, we should create a file named `test_extension.py` and put it in the `tests/piqueserver` directory. We should also create a `test_scripts` directory under directory `tests/piqueserver` here we whould place our test-scripts in order to test loading scripts in `test_extensions.py`. 
-- Requirement #1: write a **new unit test** that, given a script name load a script and assert that the returned module is loaded properly.  
-_Done_: `test_load_script()`
-- Requirement #2: write a **new unit test** that applies the script of a given script module and then assert that the resulting class has some of the desired properties.  
-_Done_: `test_apply_scripts()`
-- Requirement #3: move the **old unit test** `test_checkscripts()` from file `test_server.py`.  
-_Done_
-- Requirement #4: write a **new unit test** that use a name for game mode, check it and then assert if the result is as expected.  
-_Done_: `test_check_game_mode()`
+- Requirement #1: write a **new unit test** that, given a script name load a script and assert that the returned module is loaded properly. _Done_: `test_load_script()`
+- Requirement #2: write a **new unit test** that applies the script of a given script module and then assert that the resulting class has some of the desired properties. _Done_: `test_apply_scripts()`
+- Requirement #3: move the **old unit test** `test_checkscripts()` from file `test_server.py`. _Done_
+- Requirement #4: write a **new unit test** that use a name for game mode, check it and then assert if the result is as expected. _Done_: `test_check_game_mode()`
