@@ -1,0 +1,1 @@
+NotAFile said us to use the [Napoleon docstring syntax](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/).
