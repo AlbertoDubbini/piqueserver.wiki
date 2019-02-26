@@ -1,6 +1,6 @@
 NotAFile said us to use the [Napoleon docstring syntax](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/).
 
-More specifically we'll use Google style:
+More specifically I believe it makes sense to use Google style:
 ```python
 def func(arg1, arg2):
     """Summary line.
